@@ -1214,6 +1214,21 @@
       "especial": "Sim",
       "obs": "Yellow Vinyl",
       "capa": "https://m.media-amazon.com/images/I/71SXATDAU-L._UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": 83,
+      "artista": "The Bill Evans Trio",
+      "album": "Sunday at The Village Vanguard",
+      "ano": 1961,
+      "compra": 2026,
+      "genero": "Jazz",
+      "condicao": "Novo",
+      "dono": "Pedro",
+      "onde": "Casa Pedro",
+      "ouvido": "Não",
+      "especial": "Sim",
+      "obs": "Clear Orange LP",
+      "capa": "https://cdn11.bigcommerce.com/s-rdecee92oy/products/64190/images/6642540/1crflp00609ob__72409.1794634452.500.750.jpg?c=2"
     }
   ],
   "wishlist": [
@@ -1826,5 +1841,5 @@
       "obs": ""
     }
   ],
-  "last_updated": "2026-11-24T17:31:27.645Z"
+  "last_updated": "2026-11-28T18:08:32.043Z"
 }
