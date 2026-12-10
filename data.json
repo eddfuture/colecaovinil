@@ -1229,6 +1229,21 @@
       "especial": "Sim",
       "obs": "Clear Orange LP",
       "capa": "https://imusic.b-cdn.net/images/item/original/799/8436559463799.jpg?bill-evans-trio-2018-sunday-at-the-village-vanguard-limited-solid-green-vinyl-lp&class=scaled&v=1517096549"
+    },
+    {
+      "id": 84,
+      "artista": "Rick Wakeman",
+      "album": "The Six Wives of Henry VIII",
+      "ano": 1973,
+      "compra": 2026,
+      "genero": "Rock Progressivo",
+      "condicao": "Usado",
+      "dono": "Pedro",
+      "onde": "Casa Pedro",
+      "ouvido": "Não",
+      "especial": "Não",
+      "obs": "",
+      "capa": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHJVuiF2lc82qnAl3YXKW5o9RIMzUpQ3Z6QPOkeVLeyrzBUph8NMEaEo8&s=10"
     }
   ],
   "wishlist": [
@@ -1841,5 +1856,5 @@
       "obs": ""
     }
   ],
-  "last_updated": "2026-12-10T17:31:33.329Z"
+  "last_updated": "2026-12-10T17:33:20.408Z"
 }
